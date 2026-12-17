@@ -9,7 +9,7 @@
 ## 📁 Structure du projet
 
 ```text
-Cap-Cake/
+
 │
 ├── index.html          Page d'accueil
 ├── apropos.html        Présentation de projet
